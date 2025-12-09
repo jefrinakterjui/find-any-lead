@@ -6,7 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { FiArrowUpRight } from "react-icons/fi";
+import { FiArrowUpRight, FiMail, FiLinkedin } from "react-icons/fi";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -40,10 +40,37 @@ export default function AboutFounder() {
             fill
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent" />
-          <div className="absolute bottom-8 left-8 text-white">
-            <p className="font-bold text-xl">Alamin Islam</p>
-            <p className="text-slate-200 text-sm">Cold Email Architect</p>
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent" />
+          
+          <div className="absolute bottom-0 left-0 w-full p-8 flex items-end justify-between">
+            <div className="text-white">
+              <p className="font-bold text-xl leading-tight">Alamin Islam</p>
+              <p className="text-slate-300 text-sm mt-1">Cold Email Architect</p>
+            </div>
+
+            <div className="flex flex-col items-end gap-2 text-right">
+                <a 
+                    href="mailto:alamin@findanylead.com" 
+                    className="flex items-center gap-2 text-sm font-medium text-slate-300 hover:text-white transition-colors group"
+                >
+                    <div className="p-1.5 rounded-full bg-white/10 group-hover:bg-white/20 transition-colors">
+                        <FiMail className="w-3.5 h-3.5" />
+                    </div>
+                    <span className="hidden sm:inline">alamin@findanylead.com</span>
+                </a>
+                
+                <a 
+                    href="https://www.linkedin.com/in/alaminxtk" 
+                    target="_blank"
+                    rel="noopener noreferrer" 
+                    className="flex items-center gap-2 text-sm font-medium text-slate-300 hover:text-white transition-colors group"
+                >
+                    <div className="p-1.5 rounded-full bg-white/10 group-hover:bg-white/20 transition-colors">
+                        <FiLinkedin className="w-3.5 h-3.5" />
+                    </div>
+                    <span>/in/alaminxtk</span>
+                </a>
+            </div>
           </div>
         </div>
 

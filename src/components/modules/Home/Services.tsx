@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useRef, useEffect, useState } from "react";
-import { Mail, Map, Users, ArrowRight } from "lucide-react";
+import { Mail, Map, Users, ArrowRight, Target } from "lucide-react"; // Import Target icon
 import Link from "next/link";
 
 const services = [
@@ -26,6 +26,15 @@ const services = [
     slug: "lead-list-generation",
     desc: "We’ll set up the systems and processes necessary to build high quality lists in-house.",
     icon: <Users className="w-8 h-8" />,
+    color: "text-slate-900",
+    bg: "bg-slate-100",
+  },
+  // New Service Added
+  {
+    title: "Contact List Building Service",
+    slug: "contact-list-building",
+    desc: "Get manually verified, high-intent contact lists built specifically for your outreach campaigns.",
+    icon: <Target className="w-8 h-8" />,
     color: "text-slate-900",
     bg: "bg-slate-100",
   },
@@ -72,13 +81,12 @@ export default function Services() {
           </span>
           </h3>
         </div>
-
-        <div className="grid md:grid-cols-3 gap-8 lg:gap-10">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6"> 
           {services.map((s, i) => (
             <Link
               key={i}
               href={`/services/${s.slug}`}
-              className={`service-card group flex flex-col items-center text-center p-10 rounded-[2rem] bg-white border border-slate-100 shadow-sm transition-all duration-500 hover:shadow-2xl hover:shadow-slate-200/60 hover:-translate-y-2 hover:border-slate-200`}
+              className={`service-card group flex flex-col items-center text-center p-8 rounded-[2rem] bg-white border border-slate-100 shadow-sm transition-all duration-500 hover:shadow-2xl hover:shadow-slate-200/60 hover:-translate-y-2 hover:border-slate-200`}
               style={{
                 opacity: isVisible ? 1 : 0,
                 transform: isVisible ? "translateY(0)" : "translateY(50px)",
@@ -86,16 +94,16 @@ export default function Services() {
               }}
             >
               <div
-                className={`w-20 h-20 rounded-3xl flex items-center justify-center mb-8 transition-all duration-500 group-hover:scale-110 group-hover:rotate-3 ${s.bg} ${s.color}`}
+                className={`w-16 h-16 rounded-2xl flex items-center justify-center mb-6 transition-all duration-500 group-hover:scale-110 group-hover:rotate-3 ${s.bg} ${s.color}`}
               >
                 {s.icon}
               </div>
 
-              <h4 className="text-2xl font-bold text-slate-900 mb-4 tracking-tight leading-snug">
+              <h4 className="text-xl font-bold text-slate-900 mb-3 tracking-tight leading-snug">
                 {s.title}
               </h4>
               
-              <p className="text-slate-500 text-base leading-relaxed mb-8">
+              <p className="text-slate-500 text-sm leading-relaxed mb-6">
                 {s.desc}
               </p>
 

@@ -58,6 +58,25 @@ const servicesData = {
       "Own your data assets completely",
       "Stop relying on outdated databases"
     ]
+  },
+  "contact-list-building": {
+    title: "Hyper-Targeted Contact List Building",
+    subtitle: "Manual research. 100% Validated. Zero Bounces.",
+    description: "Don't just rely on automated software. Our dedicated research team builds custom contact lists based on your specific Ideal Customer Profile (ICP). We manually verify every single data point to ensure you're reaching real decision-makers, not catch-all servers. Perfect for campaigns that need high precision and verified direct dials.",
+    features: [
+      "Custom ICP Segmentation & Research",
+      "Human-Verified Validated Emails",
+      "Direct Dial Phone Numbers",
+      "LinkedIn Profile Mapping",
+      "Account-Based Marketing (ABM) Data",
+      "Competitor Analysis & Targeting"
+    ],
+    benefits: [
+      "Reach decision makers directly",
+      "Protect your domain reputation",
+      "Save 20+ hours of research/week",
+      "Higher open & reply rates"
+    ]
   }
 };
 

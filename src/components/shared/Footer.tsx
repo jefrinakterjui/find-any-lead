@@ -32,7 +32,7 @@ export default function Footer() {
             
             <div className="flex items-center gap-4 pt-2">
               {[
-                { icon: <Linkedin className="w-5 h-5" />, href: "https://www.linkedin.com/in/alaminxtk" },
+                { icon: <Linkedin className="w-5 h-5" />, href: "https://www.linkedin.com/company/vivasoftltd" },
                 { icon: <Facebook className="w-5 h-5" />, href: "https://www.facebook.com/salaminxtk" },
                 { icon: <Youtube className="w-5 h-5" />, href: "#" },
                 { icon: <Instagram className="w-5 h-5" />, href: "#" },

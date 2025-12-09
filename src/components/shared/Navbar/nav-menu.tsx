@@ -12,7 +12,7 @@ import {
   navigationMenuTriggerStyle,
 } from "@/components/ui/navigation-menu";
 import { NavigationMenuProps } from "@radix-ui/react-navigation-menu";
-import { Mail, Map, Users } from "lucide-react";
+import { Mail, Map, Target, Users } from "lucide-react";
 import Link from "next/link";
 
 const services = [
@@ -34,6 +34,12 @@ const services = [
     description: "Build high-quality lead lists in-house.",
     icon: <Users className="w-5 h-5 text-slate-700" />,
   },
+  {
+    title: "Contact Lists",
+    href: "/services/contact-list-building",
+    description: "Manual verified lists for your ICP.",
+    icon: <Target className="w-5 h-5 text-slate-700" />,
+  },
 ];
 
 export const NavMenu = (props: NavigationMenuProps) => {
@@ -45,7 +51,7 @@ export const NavMenu = (props: NavigationMenuProps) => {
             Services
           </NavigationMenuTrigger>
           <NavigationMenuContent>
-            <ul className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-1 lg:w-[400px] bg-white">
+            <ul className="grid w-[350px] gap-3 p-4 md:w-[600px] grid-cols-1 md:grid-cols-2 bg-white">
               {services.map((component) => (
                 <ListItem
                   key={component.title}
